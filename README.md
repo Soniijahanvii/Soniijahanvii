@@ -65,15 +65,6 @@
 - Developed an e-commerce website using WordPress and WooCommerce.
 
 ---
-
-### 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Soniijahanvii&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Soniijahanvii&layout=compact&theme=tokyonight)
-
----
-
 ### 🤝 Connect With Me
 
 <p>
