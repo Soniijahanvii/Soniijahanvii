@@ -30,28 +30,34 @@
 
 ### 🚀 Featured Projects
 
-**1. HRMS & Attendance Management System**
-- Developed an HRMS dashboard with attendance, punch-in/out, leave management and activity tracking.
-- Technologies: React.js, Tailwind CSS, PHP, MySQL.
+#### 1. HRMS & Attendance Management System
+- Developed an employee attendance dashboard with punch-in/out, leave management and activity tracking.
+- **Tech Stack:** React.js, Tailwind CSS, PHP, MySQL.
+- 🔗 [Live Website](https://clockin.sirican.digital/)
 
-**2. RIE 2027 Website**
+#### 2. RIE 2027 Website
 - Developed Hotel Booking and MyEO modules with backend integration and database-connected functionality.
-- Technologies: Next.js, Node.js, SQL.
+- **Tech Stack:** Next.js, Node.js, SQL.
+- 🔗 [Live Website](https://www.rie2027.co.in/)
 
-**3. HRH Hotels Website**
-- Developed a responsive hotel website with API integration to fetch hotel details based on check-in and check-out dates.
-- Technologies: React.js, Tailwind CSS, API Integration.
+#### 3. HRH Hotels Website
+- Built a responsive hotel website with API integration to fetch hotel details based on check-in and check-out dates.
+- **Tech Stack:** React.js, Tailwind CSS, API Integration.
+- 🔗 [Live Website](https://hrhhotels.sirican.digital/)
 
-**4. Wedding Website**
+#### 4. Wedding Website
 - Developed a responsive wedding website with a guest registration form connected to Google Sheets.
-- Technologies: React.js, Tailwind CSS, Google Sheets.
+- **Tech Stack:** React.js, Tailwind CSS, Google Sheets.
+- 🔗 [Live Website](https://virajanastasiiawedding.com/)
 
-**5. Dfurn Website**
+#### 5. Dfurn Website
 - Developed frontend functionality and integrated APIs.
-- Technologies: Angular, API Integration.
+- **Tech Stack:** Angular, API Integration.
 
-**6. Banyanroots Website**
+#### 6. Banyanroots Website
 - Developed an e-commerce website using WordPress and WooCommerce.
+- **Tech Stack:** WordPress, WooCommerce.
+
 
 ---
 ### 🤝 Connect With Me
