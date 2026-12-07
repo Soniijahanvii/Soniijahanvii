@@ -20,24 +20,13 @@
 
 ---
 
-### 🛠️ Technical Skills
 
-**Frontend Development**
-- HTML5, CSS3, JavaScript
-- React.js, Angular
-- Tailwind CSS, Bootstrap
+<h3 align="left">🛠️ Languages and Tools</h3>
 
-**Backend & Database**
-- PHP, Node.js
-- MySQL, SQL
-- REST API Integration
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,tailwind,bootstrap,php,nodejs,mysql,wordpress,git,github,figma,postman" />
+</p>
 
-**CMS & Tools**
-- WordPress, WooCommerce
-- Git, GitHub, VS Code
-- Figma, Postman
-
----
 
 ### 🚀 Featured Projects
 
