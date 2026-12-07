@@ -60,15 +60,18 @@
 
 
 ---
-### 🤝 Connect With Me
 
-<p>
-  <a href="https://github.com/Soniijahanvii">
-    GitHub
+<h3 align="left">🤝 Connect With Me</h3>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/jahanvi-soni-4135a9216/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  |
-  <a href="https://www.linkedin.com/in/jahanvi-soni-4135a9216/">
-    LinkedIn
+  <a href="https://github.com/Soniijahanvii" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:jahanvisoni72@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
 
